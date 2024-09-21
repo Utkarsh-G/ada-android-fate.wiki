@@ -11,7 +11,7 @@ NSR
 
 - Skilled Jinteki Hacker
 - * Nisei cohort and all that means
-- Stealth 4, Notice 3, Investigate 2, Default 0
+- ***** 5, Stealth 2, Notice 3, Investigate 2, Default 0
 
 ## Reina Roja
 
